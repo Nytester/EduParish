@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from app.main import _load_parishes; data = _load_parishes\\(\\); print\\(f'Loaded {len\\(data\\)} parishes'\\); print\\('First parish keys:', list\\(data[0].keys\\(\\)\\)\\); print\\('Sample:', {k: data[0][k] for k in ['parish','need_score','performance_score','best_action','short_reason']}\\)\")",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
